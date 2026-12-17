@@ -1,5 +1,12 @@
 # provost-model — Changelog
 
+## 0.2.2 — 2026-12-17
+
+- **`CLAUDE.md` no longer links the owner's ticket board**, which is private
+  (ST-049). It says instead never to link the board, or any `claude.ai`
+  page, from this repository or anything public made from it. Nothing in
+  the package changes: the model is 0.2.0's.
+
 ## 0.2.1 — 2026-11-10
 
 - **Every change moves the version** (shared_tools BN-002): a pull request
